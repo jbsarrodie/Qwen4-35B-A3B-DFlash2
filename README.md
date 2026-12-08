@@ -19,13 +19,11 @@ tags:
 [Blog](https://inco.ai/blog/dflash2/) | [GitHub](https://github.com/z-lab/dflash)
 
 This repository contains the DFlash 2 draft model for
-[`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B).
-It is not a standalone language model: it runs inside a speculative
-decoding server and drafts tokens for the target model to verify.
-
-It is fine-tuned from RadixArk's
+[`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B),
+fine-tuned from RadixArk's
 [`RadixArk/Qwen4-35B-A3B-Dflash2`](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2)
-on long-context data.
+on long-context data. It is not a standalone language model: it runs inside
+a speculative decoding server and drafts tokens for the target model to verify.
 
 DFlash 2 is a block-diffusion drafter for speculative decoding. It predicts
 a whole block of tokens in a single pass and keeps the top candidates at
